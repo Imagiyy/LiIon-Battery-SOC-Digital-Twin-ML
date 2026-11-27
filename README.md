@@ -119,3 +119,4 @@ Developed by **Maanas S**, **Abrar M**, **Abhinav Pradeep**, and **Varun Ladda**
 
 - **Live Demo:** [digital-twin-ml-based-battery-soc-e.vercel.app](https://digital-twin-ml-based-battery-soc-e.vercel.app)
 - **Issues & Feedback:** [GitHub Issues](https://github.com/Imagiyy/Digital-Twin--ML-Based-Battery-SOC-Estimation/issues)
+- **Direct Contact:** [zuwiabrar@gmail.com](mailto:zuwiabrar@gmail.com)
