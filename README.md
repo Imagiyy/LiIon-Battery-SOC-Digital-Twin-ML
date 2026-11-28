@@ -17,8 +17,8 @@ Hardware-in-the-loop digital twin for real-time Lithium-ion State of Charge (SOC
 ### Linux / macOS (`Makefile`)
 
 ```bash
-git clone https://github.com/Imagiyy/Digital-Twin--ML-Based-Battery-SOC-Estimation.git
-cd Digital-Twin--ML-Based-Battery-SOC-Estimation
+git clone https://github.com/Imagiyy/LiIon-Battery-SOC-Digital-Twin-ML.git
+cd LiIon-Battery-SOC-Digital-Twin-ML
 pip install -r requirements.txt
 
 make setup       # Verify Python dependencies
@@ -118,5 +118,5 @@ For C parity verification on Windows: `gcc -O3 -I firmware\include firmware\test
 Developed by **Maanas S**, **Abrar M**, **Abhinav Pradeep**, and **Varun Ladda** (*Department of Electrical & Electronics Engineering, Amrita School of Engineering*).
 
 - **Live Demo:** [digital-twin-ml-based-battery-soc-e.vercel.app](https://digital-twin-ml-based-battery-soc-e.vercel.app)
-- **Issues & Feedback:** [GitHub Issues](https://github.com/Imagiyy/Digital-Twin--ML-Based-Battery-SOC-Estimation/issues)
+- **Issues & Feedback:** [GitHub Issues](https://github.com/Imagiyy/LiIon-Battery-SOC-Digital-Twin-ML/issues)
 - **Direct Contact:** [zuwiabrar@gmail.com](mailto:zuwiabrar@gmail.com)
